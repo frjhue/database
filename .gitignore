@@ -1,0 +1,10 @@
+.venv/
+data/
+uploads/
+__pycache__/
+cat > .gitignore <<'EOF'
+.venv/
+data/
+uploads/
+__pycache__/
+.pyc
